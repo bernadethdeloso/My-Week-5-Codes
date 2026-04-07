@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PF 102: Event-Driven Programming Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>PF 102: Async & Interactive Patterns</h1>
+            <p>Week 5 Coursework Demonstration</p>
+        </header>
+
+        <main class="grid">
+            <!-- Section 1: Intervals & Timers -->
+            <section class="card">
+                <h2>1. Countdown Timer</h2>
+                <div class="timer-box">
+                    <div id="display" class="timer-text">00:00</div>
+                    <div class="controls">
+                        <button id="startBtn">Start (30s)</button>
+                        <button id="stopBtn" class="secondary">Clear</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Loading States -->
+            <section class="card">
+                <h2>2. Loading States</h2>
+                <div class="async-box">
+                    <button id="saveBtn">Save Changes</button>
+                    <p id="saveStatus"></p>
+                </div>
+            </section>
+
+            <!-- Section 3: Debouncing -->
+            <section class="card">
+                <h2>3. Debouncing (Search)</h2>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                    <div class="status-indicator">
+                        <small>Debounced Trigger:</small>
+                        <div id="searchResult">Waiting for input...</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Throttling -->
+            <section class="card">
+                <h2>4. Throttling (Resize/Move)</h2>
+                <div id="trackArea" class="track-area">
+                    Move Mouse Here
+                </div>
+                <div class="stats">
+                    <p>Raw Events: <span id="rawCount">0</span></p>
+                    <p>Throttled: <span id="throttledCount">0</span></p>
+                </div>
+            </section>
+        </main>
+    </div>
+    </section>
+
+             <!-- SECTION 5: NOTIFICATION SYSTEM (THE MISSING SECTION) -->
+            <section class="card full-width">
+                <h2>5. Notification System</h2>
+                <p>These buttons trigger temporary, auto-dismissing messages.</p>
+                <div class="controls mt-4">
+                    <button onclick="showNotification('Operation successful!', 'success')">Success Notification</button>
+                    <button onclick="showNotification('An error occurred.', 'error')" class="danger">Error Notification</button>
+                    <button onclick="showNotification('General info message.', 'info')" class="secondary">Info Notification</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- The container where notifications will be injected by JavaScript -->
+    <div id="notifications" class="notification-area"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
